@@ -1,0 +1,8 @@
+.venv/
+.vendor/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/catalog.db
+data/vector.db
+*.log

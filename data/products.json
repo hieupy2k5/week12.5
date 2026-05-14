@@ -1,0 +1,134 @@
+[
+  {
+    "id": "P001",
+    "name": "MacBook Air M3 13",
+    "category": "laptop",
+    "brand": "Apple",
+    "price": 31990000,
+    "stock": 8,
+    "rating": 4.8,
+    "tags": ["mỏng nhẹ", "pin lâu", "lập trình", "văn phòng"],
+    "description": "Laptop 13 inch dùng chip M3, rất nhẹ, pin dài, phù hợp cho lập trình, làm việc di động và sinh viên."
+  },
+  {
+    "id": "P002",
+    "name": "Dell XPS 13 Plus",
+    "category": "laptop",
+    "brand": "Dell",
+    "price": 35990000,
+    "stock": 5,
+    "rating": 4.7,
+    "tags": ["cao cấp", "màn hình đẹp", "lập trình", "siêu di động"],
+    "description": "Laptop Windows cao cấp với thiết kế mỏng, màn hình sắc nét và hiệu năng tốt cho lập trình viên."
+  },
+  {
+    "id": "P003",
+    "name": "Lenovo ThinkPad T14",
+    "category": "laptop",
+    "brand": "Lenovo",
+    "price": 28990000,
+    "stock": 11,
+    "rating": 4.6,
+    "tags": ["bền bỉ", "bàn phím tốt", "doanh nghiệp", "lập trình"],
+    "description": "Laptop bền, bàn phím thoải mái, nhiều cổng kết nối, hợp cho công việc doanh nghiệp và code lâu dài."
+  },
+  {
+    "id": "P004",
+    "name": "iPhone 15 Pro",
+    "category": "phone",
+    "brand": "Apple",
+    "price": 28990000,
+    "stock": 9,
+    "rating": 4.9,
+    "tags": ["camera tốt", "cao cấp", "quay video", "mạnh"],
+    "description": "Điện thoại cao cấp với camera chất lượng cao, hiệu năng mạnh và quay video ổn định."
+  },
+  {
+    "id": "P005",
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "phone",
+    "brand": "Samsung",
+    "price": 27990000,
+    "stock": 7,
+    "rating": 4.8,
+    "tags": ["camera zoom", "pin lớn", "android", "màn hình đẹp"],
+    "description": "Điện thoại Android cao cấp, camera zoom mạnh, pin tốt và màn hình lớn cho giải trí lẫn công việc."
+  },
+  {
+    "id": "P006",
+    "name": "Xiaomi 14",
+    "category": "phone",
+    "brand": "Xiaomi",
+    "price": 17990000,
+    "stock": 14,
+    "rating": 4.5,
+    "tags": ["giá tốt", "camera ổn", "sạc nhanh", "pin khá"],
+    "description": "Điện thoại hiệu năng cao trong tầm giá, sạc nhanh và camera đủ tốt cho nhu cầu hằng ngày."
+  },
+  {
+    "id": "P007",
+    "name": "Sony WH-1000XM5",
+    "category": "headphone",
+    "brand": "Sony",
+    "price": 8990000,
+    "stock": 12,
+    "rating": 4.8,
+    "tags": ["chống ồn", "âm thanh hay", "du lịch", "pin lâu"],
+    "description": "Tai nghe chống ồn chủ động mạnh, âm thanh cân bằng, pin dài, phù hợp đi làm và đi máy bay."
+  },
+  {
+    "id": "P008",
+    "name": "AirPods Pro 2",
+    "category": "headphone",
+    "brand": "Apple",
+    "price": 5890000,
+    "stock": 18,
+    "rating": 4.7,
+    "tags": ["không dây", "chống ồn", "nhỏ gọn", "hệ sinh thái Apple"],
+    "description": "Tai nghe true wireless nhỏ gọn, chống ồn tốt, kết nối mượt với thiết bị Apple."
+  },
+  {
+    "id": "P009",
+    "name": "JBL Tune 770NC",
+    "category": "headphone",
+    "brand": "JBL",
+    "price": 2990000,
+    "stock": 20,
+    "rating": 4.3,
+    "tags": ["giá rẻ", "không dây", "chống ồn cơ bản", "pin khỏe"],
+    "description": "Tai nghe không dây giá tốt, pin lâu và phù hợp học tập, làm việc online."
+  },
+  {
+    "id": "P010",
+    "name": "iPad Air M2",
+    "category": "tablet",
+    "brand": "Apple",
+    "price": 18990000,
+    "stock": 10,
+    "rating": 4.8,
+    "tags": ["ghi chú", "học tập", "mỏng nhẹ", "đa nhiệm"],
+    "description": "Máy tính bảng mỏng nhẹ, hiệu năng mạnh, phù hợp ghi chú, đọc tài liệu và làm việc linh hoạt."
+  },
+  {
+    "id": "P011",
+    "name": "Kindle Paperwhite",
+    "category": "ereader",
+    "brand": "Amazon",
+    "price": 3990000,
+    "stock": 16,
+    "rating": 4.6,
+    "tags": ["đọc sách", "pin lâu", "ngoài trời", "nhẹ"],
+    "description": "Máy đọc sách màn hình chống chói, pin nhiều tuần, thích hợp đọc lâu và di chuyển."
+  },
+  {
+    "id": "P012",
+    "name": "Dyson V12 Detect Slim",
+    "category": "home_appliance",
+    "brand": "Dyson",
+    "price": 15990000,
+    "stock": 4,
+    "rating": 4.7,
+    "tags": ["máy hút bụi", "nhẹ", "cao cấp", "gia đình"],
+    "description": "Máy hút bụi không dây cao cấp, lực hút mạnh và linh hoạt cho căn hộ gia đình."
+  }
+]
